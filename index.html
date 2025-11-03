@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>MayuriWedsAkash</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <!-- AOS Animation CSS -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="51">
+    
+    <!-- 🎵 Background Music -->
+<audio id="bg-music" loop>
+        <source src="Music/Sai Pallavi's Intro (From Amaran).mp3"audio/mpeg">
+    </audio>
+    
+              <!-- 🌸 Welcome Screen Start -->
+<div id="welcome-screen" class="d-flex align-items-center justify-content-center"
+style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+       background:  url('img/invite.jpg') center center/cover no-repeat;
+       z-index: 9999; flex-direction: column; text-align: center;
+       transition: opacity 1s ease;">
+
+<h1 class="font-secondary text-dark mb-4">You're Invited 💌</h1>
+<p class="mb-4" style="font-size: 18px;">Enter your name to receive your invitation</p>
+
+<input id="guestName" type="text" placeholder="Enter your name"
+    class="form-control mb-3 text-center"
+    style="width: 250px; border-radius: 25px; border: 2px solid #d4af37; padding: 10px;">
+
+<button id="enterBtn" class="btn btn-primary"
+    style="border-radius: 25px; padding: 10px 30px;">View Invitation</button>
+
+<p id="welcome-message" class="mt-4 text-dark font-weight-bold"
+    style="display: none; font-size: 20px;"></p>
+</div>
+<!-- 🌸 Welcome Screen End -->
+
+            
+    <!-- Navbar Start -->
+    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-dark navbar-dark py-3 py-lg-0 px-lg-5">
+        <a href="index.html" class="navbar-brand d-block d-lg-none">
+            <h1 class="font-italic text-white mb-n2">Mayuri <span class="text-primary"> & </span> Aakash</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+            <div class="navbar-nav ml-auto py-0">
+                <a href="#home" class="nav-item nav-link active">Home</a>
+                <a href="#about" class="nav-item nav-link">About</a>
+                <a href="#gallery" class="nav-item nav-link">Gallery</a>
+            </div>
+            <a href="index.html" class="navbar-brand mx-5 d-none d-lg-block">
+                <h1 class="font-secondary text-white mb-n2">Mayuri  <span class="text-primary">&</span>  Aakash</h1>
+            </a>
+            <div class="navbar-nav mr-auto py-0">
+                <a href="#family" class="nav-item nav-link">Family</a>
+                <a href="#event" class="nav-item nav-link">Event</a>
+                <a href="#contact" class="nav-item nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+<!-- Carousel Start -->
+<div class="container-fluid p-0 mb-5 pb-5" id="home">
+        <div id="header-carousel" class="carousel slide carousel-fade" data-ride="carousel">
+            <div class="carousel-inner">
+                
+                <!-- 🩷 FIRST image (ACTIVE) -->
+                <div class="carousel-item position-relative active" style="height: 100vh; min-height: 400px;">
+                    <img class="position-absolute w-100 h-100" src="img/img2.JPG" style="object-fit: cover;">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <div class="p-3" style="max-width: 900px;">
+                            <h1 class="display-1 font-secondary text-white mt-n3 mb-md-4">Mayuri & Aakash</h1>
+                            <div class="d-inline-block border-top border-bottom border-light py-3 px-4">
+                                <h3 class="text-uppercase font-weight-normal text-white m-0" style="letter-spacing: 2px;">We're getting married</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- 💛 SECOND image -->
+                <div class="carousel-item position-relative" style="height: 100vh; min-height: 400px;">
+                    <img class="position-absolute w-100 h-100" src="img/img1.JPG" style="object-fit: cover;">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <div class="p-3" style="max-width: 900px;">
+                            <h1 class="display-1 font-secondary text-white mt-n3 mb-md-4">Mayuri & Aakash</h1>
+                            <div class="d-inline-block border-top border-bottom border-light py-3 px-4">
+                                <h3 class="text-uppercase font-weight-normal text-white m-0" style="letter-spacing: 2px;">We're getting married</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Carousel Controls -->
+            <a class="carousel-control-prev justify-content-start" href="#header-carousel" data-slide="prev">
+                <div class="btn btn-primary px-0" style="width: 68px; height: 68px;">
+                    <span class="carousel-control-prev-icon mt-3"></span>
+                </div>
+            </a>
+            <a class="carousel-control-next justify-content-end" href="#header-carousel" data-slide="next">
+                <div class="btn btn-primary px-0" style="width: 68px; height: 68px;">
+                    <span class="carousel-control-next-icon mt-3"></span>
+                </div>
+            </a>
+        </div>
+    </div>
+    <!-- Carousel End -->
+    
+
+
+
+
+    
+    <!-- About Start -->
+    <div class="container-fluid py-5" id="about">
+        <div class="container py-5">
+            <div class="section-title position-relative text-center" data-aos="fade-up">
+                <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">About</h6>
+                <h1 class="font-secondary display-4">Groom & Bride</h1>
+                <i class="far fa-heart text-dark"></i>
+            </div>
+
+            <div class="row m-0 mb-4 mb-md-0 pb-2 pb-md-0">
+                <div class="col-md-6 p-0 text-center text-md-right" data-aos="fade-right">
+                    <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-5">
+                        <h3 class="mb-3">The Bride</h3>
+                        <p>As radiant as the morning sun and as serene as the moonlight,
+                            she carries love in her heart and happiness in her smile.
+                            Today marks the beginning of her beautiful journey of togetherness.</p>
+                        <h3 class="font-secondary font-weight-normal text-muted mb-3">
+                            <i class="fa fa-female text-primary pr-3"></i>Mayuri
+                        </h3>
+                        <div class="position-relative">
+                            <a class="btn btn-outline-primary btn-square" href="https://www.instagram.com/mayo30j?igsh=dmtxYmJiNG9ic2dy">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 p-0" style="min-height: 400px;" data-aos="fade-left">
+                    <img class="position-absolute w-100 h-100" src="img/IMG_20251031_190627.jpg" style="object-fit: cover;">
+                </div>
+            </div>
+
+            <div class="row m-0">
+                <div class="col-md-6 p-0" style="min-height: 400px;" data-aos="fade-right">
+                    <img class="position-absolute w-100 h-100" src="img/SAI06637.JPG" style="object-fit: cover;">
+                </div>
+                <div class="col-md-6 p-0 text-center text-md-left" data-aos="fade-left">
+                    <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-5">
+                        <h3 class="mb-3">The Groom</h3>
+                        <p>A gentle soul with a heart as vast as the sky,
+                            he walks into this new chapter with faith, love, and gratitude.
+                            His journey now becomes complete as he finds his forever companion.</p>
+                        <h3 class="font-secondary font-weight-normal text-muted mb-3">
+                            <i class="fa fa-male text-primary pr-3"></i>Aakash
+                        </h3>
+                        <div class="position-relative">
+                            <a class="btn btn-outline-primary btn-square" href="https://www.instagram.com/being_introvert_sky?igsh=ZmZlejdkNjMwOWU3">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+ut End -->
+
+
+   
+    <!-- Gallery Start -->
+    <div class="container-fluid bg-gallery" id="gallery" style="padding: 120px 0; margin: 90px 0;">
+        <div class="section-title position-relative text-center" style="margin-bottom: 120px;">
+            <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Gallery</h6>
+            <h1 class="font-secondary display-4 text-white">Our Photo Gallery</h1>
+            <i class="far fa-heart text-white"></i>
+        </div>
+        <div class="owl-carousel gallery-carousel">
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/IMG_20250706_134045.jpg" alt="">
+                <a href="img/IMG_20250706_134045.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/IMG_20250713_203044.jpg" alt="">
+                <a href="img/IMG_20250713_203044.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100"style="object-fit" src="img/IMG_20250713_203447.jpg" alt="">
+                <a href="img/IMG_20250713_203447.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/IMG_20250713_203954.jpg" alt="">
+                <a href="img/IMG_20250713_203954.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/IMG_20250713_210221.jpg" alt="">
+                <a href="img/IMG_20250713_210221.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+            <div class="gallery-item">
+                <img class="img-fluid w-100" src="img/IMG20250713202648.jpg " alt="">
+                <a href="img/IMG_20250814_220955.jpg" data-lightbox="gallery">
+                    <i class="fa fa-2x fa-plus text-white"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Gallery End -->
+
+    <!-- Event Start -->
+    <div class="container-fluid py-5" id="event">
+        <div class="container py-5">
+            <div class="section-title position-relative text-center" data-aos="fade-up">
+                <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Event</h6>
+                <h1 class="font-secondary display-4">Our Wedding Event</h1>
+                <i class="far fa-heart text-dark"></i>
+            </div>
+
+            <div class="row justify-content-center" data-aos="zoom-in">
+                <div class="col-md-6 text-center">
+                    <h5 class="font-weight-normal text-muted mb-3 pb-3">
+                        With joyful hearts and loving smiles, we invite you to be part of our wedding celebrations
+                    </h5>
+                </div>
+            </div>
+
+            <!-- Row 1 -->
+            <div class="row">
+                <div class="col-md-6 border-right border-primary" data-aos="fade-right">
+                    <div class="text-center text-md-right mr-md-3 mb-4 mb-md-0">
+                        <img class="img-fluid mb-4" src="img/mehandi.jpg" alt="">
+                        <h4 class="mb-1">Mehndi Ceremony</h4>
+                        <p class="text-primary mb-2"><i class="far fa-calendar-alt mr-2"></i>23rd November 2025</p>
+                        <p class="mb-2">At Our Home, Nagpur</p>
+                        <p class="mb-0">04:00PM - 07:00PM</p>
+                        <a href="https://maps.app.goo.gl/xiQZstajAwt76d8E9" target="_blank" class="btn btn-outline-primary btn-sm mt-2">
+                            <i class="fas fa-map-marker-alt mr-2"></i>View Location
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6" data-aos="fade-left">
+                    <div class="text-center text-md-left ml-md-3">
+                        <img class="img-fluid mb-4" src="img/HALDI.jpg" alt="">
+                        <h4 class="mb-1">Haldi Ceremony</h4>
+                        <p class="text-primary mb-2"><i class="far fa-calendar-alt mr-2"></i>24th November 2025</p>
+                        <p class="mb-2">At Our Home, Nagpur</p>
+                        <p class="mb-0">06:00PM - 11:00PM</p>
+                        <a href="https://maps.app.goo.gl/xiQZstajAwt76d8E9" target="_blank" class="btn btn-outline-primary btn-sm mt-2">
+                            <i class="fas fa-map-marker-alt mr-2"></i>View Location
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="row mt-5">
+                <div class="col-md-6 border-right border-primary" data-aos="fade-right">
+                    <div class="text-center text-md-right mr-md-3 mb-4 mb-md-0">
+                        <img class="img-fluid mb-4" src="img/marriage.jpg" alt="">
+                        <h4 class="mb-1">Wedding Ceremony</h4>
+                        <p class="text-primary mb-2"><i class="far fa-calendar-alt mr-2"></i>25th November 2025</p>
+                        <p class="mb-2">Padole Sanskrutik Sabhagruh, Nagpur</p>
+                        <p class="mb-0">10:41AM - 05:00PM</p>
+                        <a href="https://www.google.com/maps?q=Padole+Sanskrutik+Sabhagruh+Nagpur" target="_blank" class="btn btn-outline-primary btn-sm mt-2">
+                            <i class="fas fa-map-marker-alt mr-2"></i>View Location
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6" data-aos="fade-left">
+                    <div class="text-center text-md-left ml-md-3">
+                        <img class="img-fluid mb-4" src="img/Reception.jpg" alt="">
+                        <h4 class="mb-1">The Reception</h4>
+                        <p class="text-primary mb-2"><i class="far fa-calendar-alt mr-2"></i>26th November 2025</p>
+                        <p class="mb-2">Vithoba Lawn, Nagpur</p>
+                        <p class="mb-0">07:00PM - 12:00AM</p>
+                        <a href="https://www.google.com/maps?q=Vithoba+Lawn+Nagpur" target="_blank" class="btn btn-outline-primary btn-sm mt-2">
+                            <i class="fas fa-map-marker-alt mr-2"></i>View Location
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Event End -->
+    
+   <!-- Friends & Family Start -->
+<div class="container-fluid py-5 bg-light" id="family">
+    <div class="container pt-5 pb-3">
+        <div class="section-title position-relative text-center mb-5">
+            <h6 class="text-uppercase text-primary mb-3" style="letter-spacing: 3px;">Friends & Family</h6>
+            <h1 class="font-secondary display-4">Groomsmen & Bridesmaids</h1>
+            <i class="far fa-heart text-dark"></i>
+        </div>
+
+        <div class="row justify-content-center">
+            <!-- GROOMSMEN -->
+            <div class="col-md-5 text-center mb-5">
+                <h3 class="text-primary mb-4">Bridesmaids</h3>
+                <div class="bg-white shadow rounded-3 py-4 px-3">
+                    <div class="mb-4">
+                        <h5 class="mb-1">Sunil N Jambhulkar</h5>
+                        <p class="text-muted mb-0">Father</p>
+                    </div>
+                    <hr class="my-3" style="width: 50px; border-top: 2px solid #d4af37;">
+                    <div class="mb-4">
+                        <h5 class="mb-1">Meena S Jambhulkar</h5>
+                        <p class="text-muted mb-0">Mother</p>
+                    </div>
+                    <hr class="my-3" style="width: 50px; border-top: 2px solid #d4af37;">
+                    <div>
+                        <h5 class="mb-1">Nikhil S Jambhulkar</h5>
+                        <p class="text-muted mb-0">Brother</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BRIDESMAIDS -->
+            <div class="col-md-5 text-center mb-5">
+                <h3 class="text-primary mb-4">Groomsmen</h3>
+                <div class="bg-white shadow rounded-3 py-4 px-3">
+                    <div class="mb-4">
+                        <h5 class="mb-1">Namdevrao Mathankar</h5>
+                        <p class="text-muted mb-0">Father</p>
+                    </div>
+                    <hr class="my-3" style="width: 50px; border-top: 2px solid #d4af37;">
+                    <div class="mb-4">
+                        <h5 class="mb-1">Shobhatai Mathankar</h5>
+                        <p class="text-muted mb-0">Mother</p>
+                    </div>
+                    <hr class="my-3" style="width: 50px; border-top: 2px solid #d4af37;">
+                    <div>
+                        <h5 class="mb-1">Rahul Mathankar</h5>
+                        <p class="text-muted mb-0">Brother</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Friends & Family End -->
+
+<!-- Optional Fade Animation -->
+<style>
+#family .bg-white {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#family .bg-white:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+#family hr {
+    margin: 0 auto;
+}
+</style>
+
+   <!-- Footer Start -->
+<div class="container-fluid bg-dark text-white py-5" id="contact" style="margin-top: 90px;">
+    <div class="container text-center py-5">
+        <div class="section-title position-relative text-center">
+            <h1 class="font-secondary display-3 text-white">Thank You</h1>
+            <i class="far fa-heart text-white"></i>
+        </div>
+
+        <div class="d-flex justify-content-center mb-4">
+            <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.facebook.com/share/1A4iQR4zSq/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.linkedin.com/in/nikhilj27?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a class="btn btn-lg btn-outline-light btn-lg-square" href="https://www.instagram.com/kaathalae_1?igsh=ZGp3Y3k2OTJscWxk" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+
+        <div class="d-flex justify-content-center py-2">
+            <a class="text-white" href="mailto:nikhiljambhulkar27@gmail.com">nikhiljambhulkar27@gmail.com</a>
+            <span class="px-3">|</span>
+            <a class="text-white" href="tel:+918308942733">+91 8308942733</a>
+        </div>
+
+        <p class="m-0">
+            Designed by <span class="text-primary">Nikhil Jambhulkar</span>
+        </p>
+    </div>
+</div>
+
+
+    <!-- Footer End -->
+
+
+    <!-- Scroll to Bottom -->
+    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-outline-primary btn-lg-square back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
+    <script>
+        $(document).ready(function(){
+            $(".gallery-carousel").owlCarousel({
+                autoplay: true,          // Enables auto sliding
+                autoplayTimeout: 3000,   // 3 seconds between slides
+                autoplayHoverPause: true,// Pause when mouse hovers
+                loop: true,              // Infinite loop
+                margin: 10,              // Space between images
+                nav: false,              // Hide next/prev arrows
+                dots: false,             // Hide dots if you want clean look
+                responsive:{
+                    0:{ items:1 },
+                    576:{ items:2 },
+                    768:{ items:3 },
+                    992:{ items:4 }
+                }
+            });
+        });
+        </script>
+        
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+            document.getElementById("enterBtn").addEventListener("click", function() {
+                const nameInput = document.getElementById("guestName").value.trim();
+                const message = document.getElementById("welcome-message");
+                const welcomeScreen = document.getElementById("welcome-screen");
+            
+                if (nameInput === "") {
+                    alert("Please enter your name 💐");
+                    return;
+                }
+            
+                message.textContent = `Welcome, ${nameInput}! You are invited to our wedding 💞`;
+                message.style.display = "block";
+            
+                // Fade out animation
+                setTimeout(() => {
+                    welcomeScreen.style.opacity = "0"; // fade out
+                    setTimeout(() => {
+                        welcomeScreen.style.display = "none"; // hide fully
+                        welcomeScreen.style.zIndex = "-1";
+            
+                        // ✅ Scroll smoothly to the Home section
+                        const homeSection = document.getElementById("home");
+                        if (homeSection) {
+                            homeSection.scrollIntoView({ behavior: "smooth" });
+                        }
+                    }, 1000);
+                }, 2000);
+            });
+            </script>
+<script>
+    const music = document.getElementById("bg-music");
+    const toggleBtn = document.getElementById("toggle-music");
+    
+    // ⏱ Set start and end times (in seconds)
+    const startTime = 1;  // yaha se music start hoga
+    const endTime = 60;    // yaha par music band ho jayega
+    
+    // 🎵 Play when "View Invitation" is clicked
+    document.getElementById("enterBtn").addEventListener("click", function () {
+        setTimeout(() => {
+            if (music) {
+                music.currentTime = startTime; // start from chosen time
+                music.play().then(() => {
+                    toggleBtn.textContent = "🔊 Music ON";
+                }).catch(() => console.log("Autoplay blocked until user interacts."));
+            }
+        }, 1500);
+    });
+    
+    // 🎚️ Toggle Music ON/OFF
+    toggleBtn.addEventListener("click", function () {
+        if (music.paused) {
+            music.currentTime = startTime; // play again from startTime
+            music.play();
+            toggleBtn.textContent = "🔊 Music ON";
+        } else {
+            music.pause();
+            toggleBtn.textContent = "🔇 Music OFF";
+        }
+    });
+    
+    // 💤 Optional: Pause when tab inactive
+    document.addEventListener("visibilitychange", function () {
+        if (document.hidden) {
+            music.pause();
+            toggleBtn.textContent = "🔇 Music OFF";
+        } else {
+            music.play();
+            toggleBtn.textContent = "🔊 Music ON";
+        }
+    });
+    
+    // ⏹ Stop automatically at endTime
+    music.addEventListener("timeupdate", function () {
+        if (music.currentTime >= endTime) {
+            music.pause();
+            toggleBtn.textContent = "🔇 Music OFF";
+        }
+    });
+    </script>   
+        
+    <script>
+        AOS.init({
+            duration: 1000,  // Animation duration (ms)
+            once: true       // Animate only once
+        });
+        </script>   
+</body>
+</html>
